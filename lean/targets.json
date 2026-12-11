@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-212002-2C5E-RadialExtremalityOfStochasticSpectrumBoundary",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $n>3$, is every point of $\\partial\\mathrm{SL}_1^n$ radially extremal? The conjectured inclusion is\n$$\\partial\\mathrm{SL}_1^n\\subseteq E_n.$$\nThus it asserts that every $x=(1,x_2,\\ldots,x_n)$ in $\\partial\\mathrm{SL}_1^n$ belongs to $\\mathrm{SL}_1^n$ and that, for every real $\\alpha>1$,\n$$ (1,\\alpha x_2,\\ldots,\\alpha x_n)\\notin\\mathrm{SL}_1^n. $$",
+          "title": "Radial extremality of boundary spectra of stochastic matrices",
+          "value": "The conjecture asks whether the boundary of the normalized spectrum region for row stochastic matrices can be described by radial extremality in every dimension greater than three."
+        },
+        "zh": {
+          "statement": "对每个大于 $3$ 的正整数 $n$，$\\partial\\mathrm{SL}_1^n$ 上的每个点是否都具有径向极值性？原文猜想\n$$\\partial\\mathrm{SL}_1^n\\subseteq E_n.$$\n也就是说，$\\partial\\mathrm{SL}_1^n$ 中的每个 $x=(1,x_2,\\ldots,x_n)$ 都属于 $\\mathrm{SL}_1^n$，并且对每个实数 $\\alpha>1$，都有\n$$ (1,\\alpha x_2,\\ldots,\\alpha x_n)\\notin\\mathrm{SL}_1^n. $$",
+          "title": "随机矩阵谱区域边界点的径向极值性",
+          "value": "该猜想询问在每个大于三的维数中，能否用径向极值性描述行随机矩阵归一化谱区域的边界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Charles R. Johnson",
+          "Pietro Paparella"
+        ],
+        "locator": "Conjecture Nine dot Two in Section Nine on page twenty-seven. Section Three, subsection Two defines the normalized stochastic spectrum region. Section Three, subsection Four gives Definition Three dot Sixteen and specifies the ambient space in the proof of Theorem Three dot Seventeen.",
+        "path": "README.md",
+        "prior_credit": "Charles R. Johnson and Pietro Paparella proposed the conjecture and defined radial extremality in their paper on Perron similarities and the nonnegative inverse eigenvalue problem.",
+        "revision": "7e5f3b5ed3634b007ab31001c1b861d4a63497db",
+        "sha256": "daab38a8046a5f01a470eb3b95f1b93b3469230ec8962481416157cbfa7a10f1"
+      },
+      "state": "preparing",
+      "target_digest": "2480ea4e76a16115f8c5f780202804161e297ad6bee858789f1c3ce4b4b1fbf8"
+    }
+  }
 }
