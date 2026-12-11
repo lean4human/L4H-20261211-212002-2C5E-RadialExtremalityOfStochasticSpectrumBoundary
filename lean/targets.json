@@ -24,6 +24,30 @@
           "value": "该猜想询问在每个大于三的维数中，能否用径向极值性描述行随机矩阵归一化谱区域的边界。"
         }
       },
+      "review": {
+        "boundary_cases": "Dimension four is included and dimension three is excluded. Scaling by one is excluded. Repeated entries and a zero tail are allowed by the normalized spectral list definition.",
+        "correspondence": {
+          "conclusion": "The list must belong to the normalized region and scaling its remaining coordinates by any real number greater than one must give an unrealizable list with first entry one.",
+          "correspondence": "Lean’s first index is zero and represents the paper’s first coordinate. The polynomial product defines multiset equality, the frontier uses the stated ambient topology and the scaled function reattaches the fixed first coordinate to the scaled projection.",
+          "definitions": "Pages one and six describe spectra as lists representing multisets. Page four defines the real stochastic matrix and coordinate projection. Page seven normalizes the first entry to one. Page nine gives the definition of radial extremality.",
+          "hypotheses": "The dimension is a natural number greater than three and the list lies on the boundary of the normalized region in the usual topology of the full complex coordinate space.",
+          "reviewer": "site-review-zvt0iauPFI1Yrw44_jUDv8qHrRGP5iC2khNwae-ANvg",
+          "scope": "This registration covers the independent conjecture on page twenty-seven. The same page contains the separate Question Nine dot One about Hadamard closed cones and polytopes. Their answers have different proof obligations.",
+          "source_statement": "Johnson and Paparella, fourth preprint version, page twenty-seven, Section Nine, Conjecture Nine dot Two, ask whether every boundary point of the normalized stochastic list region in each natural dimension greater than three is extremal."
+        },
+        "dependencies": "The source locations are Section Two, subsection One, Section Three, subsections Two and Four, and the independent conjecture in Section Nine. The target imports Mathlib and defines the spectrum region internally.",
+        "domains": "The dimension is finite, the list is an ordered complex vector, the witnesses are real square matrices, and the scalar used for expansion is real.",
+        "evidence": {
+          "audit_sha256": "78c1f3e8a5e9a5a35083163dee77e527f8abd2209a04000ff45a58740ed598f7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "48011f6e486263b24973ca03e8dbc3b5513acfcaded4211ba9a8c6981e102945"
+        },
+        "nonvacuity": "The identity matrix realizes a normalized point on the ambient frontier. Matrices with all rows the first standard basis row also realize the normalized list with zero tail.",
+        "preparer": "site-publication-7e5f3b5ed3634b007ab31001c1b861d4a63497db",
+        "reviewer": "site-review-zvt0iauPFI1Yrw44_jUDv8qHrRGP5iC2khNwae-ANvg",
+        "source_sha256": "daab38a8046a5f01a470eb3b95f1b93b3469230ec8962481416157cbfa7a10f1",
+        "target_digest": "2480ea4e76a16115f8c5f780202804161e297ad6bee858789f1c3ce4b4b1fbf8"
+      },
       "source": {
         "authors": [
           "Charles R. Johnson",
@@ -35,7 +59,7 @@
         "revision": "7e5f3b5ed3634b007ab31001c1b861d4a63497db",
         "sha256": "daab38a8046a5f01a470eb3b95f1b93b3469230ec8962481416157cbfa7a10f1"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "2480ea4e76a16115f8c5f780202804161e297ad6bee858789f1c3ce4b4b1fbf8"
     }
   }
