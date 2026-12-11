@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimensions one, two and three lie outside the conjecture. Dimension four is the first covered instance, with all larger natural dimensions retained.",
+      "clause": "dimensions",
+      "conclusion": "In each eligible dimension the target makes the boundary claim for the normalized stochastic spectrum region in that same dimension.",
+      "definitions": "The finite index type represents the paper’s coordinate indices, with zero in Lean representing the source’s first coordinate.",
+      "dependencies": "The use of natural numbers and finite indices is standard Mathlib notation. The argument needs no external resolution theorem.",
+      "hypotheses": "The dimension bound entails positivity and supplies the proof needed to form the first index. The target adds no hypothesis on dimension within that range.",
+      "nonvacuity": "The inequality is attained by dimension four. In that dimension the identity matrix supplies a normalized stochastic spectrum.",
+      "quantifiers": "The positive dimension is arbitrary and must strictly exceed three. Lean binds a natural number and a proof of this strict inequality before choosing the index set.",
+      "scope_and_credit": "The strict dimension cutoff is from Johnson and Paparella’s own Conjecture Nine dot Two on page twenty-seven of the fourth preprint version.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero entries, repeated rows and reducible matrices satisfy the same test when their row sums are one. Thus the original domain includes degenerate stochastic realizations.",
+      "clause": "row-stochastic-realization",
+      "conclusion": "The entrywise inequalities and row sum equalities encode the stochasticity part of the existential witness required for membership.",
+      "definitions": "The witness is a square matrix with real entries. Every entry is nonnegative and every sum ranges over all columns of the chosen row.",
+      "dependencies": "Matrix indexing and the finite sum over all columns implement the elementary row conditions from Section Two, subsection One, on page four.",
+      "hypotheses": "The witness matrix uses the same dimension as the spectral list. Its entry and row sum constraints are precisely the stochasticity requirements of Section Two.",
+      "nonvacuity": "Identity matrices and matrices with every row equal to the first standard basis row both furnish real stochastic witnesses.",
+      "quantifiers": "Membership uses an existential witness matrix for each specified spectrum vector. The entry inequality ranges over every pair of indices and the sum constraint over every row.",
+      "scope_and_credit": "This witness implements Johnson and Paparella’s stochastic matrix convention for the spectrum region used in their conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Additional occurrences of one and repeated eigenvalues are retained by the finite list and its indexed product. The first coordinate is chosen even when one occurs several times.",
+      "clause": "normalized-ordered-spectrum",
+      "conclusion": "The equality of characteristic polynomials and the first coordinate equality give exactly the normalized subregion of stochastic lists.",
+      "definitions": "The list is a complex valued function on the finite coordinate set. Lean’s first index represents the first coordinate fixed to one in the paper.",
+      "dependencies": "Section Three, subsection Two, defines stochastic lists and normalizes the first coordinate on pages six and seven. Mathlib supplies the corresponding finite matrix and polynomial objects.",
+      "hypotheses": "Membership fixes only the first coordinate at one and requires a realizing matrix. The remaining entries can be in any order and can also equal one.",
+      "nonvacuity": "The identity matrix realizes the list consisting entirely of ones. This instance satisfies the definition in every covered dimension.",
+      "quantifiers": "The region contains each ordered complex list having first coordinate one if there exists a stochastic matrix whose spectrum has exactly those entries with multiplicity.",
+      "scope_and_credit": "The normalized region is Johnson and Paparella’s spectral list region. Its ordered coordinates represent the spectrum multiset of the real realizing matrix.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When several coordinates coincide, their factors repeat with the same multiplicity. The product retains repeated zero eigenvalues as repeated factors of the polynomial variable.",
+      "clause": "characteristic-polynomial",
+      "conclusion": "Equality with the full indexed product says precisely that the complex roots of the characteristic polynomial are the prescribed eigenvalues with their algebraic multiplicities.",
+      "definitions": "The characteristic polynomial is taken after entrywise coercion into the complex numbers. Each factor is the polynomial variable minus the constant polynomial for the indexed eigenvalue.",
+      "dependencies": "Mathlib’s characteristic polynomial and the factorization of a monic polynomial over the complex numbers implement the multiset convention on pages one and six.",
+      "hypotheses": "The matrix still has real entries and is stochastic before coercion. The list has exactly as many entries as the degree of the characteristic polynomial.",
+      "nonvacuity": "For an identity witness, both sides give the polynomial variable minus one raised to the dimension. This is a compatible realization with a repeated eigenvalue.",
+      "quantifiers": "For each chosen witness matrix and list, the equality is an identity of polynomials. The product contains one linear factor for each coordinate.",
+      "scope_and_credit": "The polynomial criterion is the formal encoding of the realized spectrum multiset in the original paper. The factorization is an equivalent expression of that membership test.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The normalization confines the region to a hyperplane of empty interior in the ambient space. This explains why realizable lists can lie on the frontier even when their tails admit further scaling.",
+      "clause": "ambient-boundary-and-membership",
+      "conclusion": "The first conjunct requires membership in the normalized region, which is part of the definition of an extremal point and hence part of the proposed inclusion.",
+      "definitions": "The frontier is taken in the product topology of the complex coordinates. For finitely many coordinates this is the topology of the sup norm balls used in the paper.",
+      "dependencies": "The topology comes from Mathlib’s complex numbers and finite function space. Page nine specifies the full ambient sup norm neighborhood in the proof of Theorem Three dot Seventeen.",
+      "hypotheses": "Boundary membership is the premise on the list. The ambient space is the full complex coordinate space that appears in the proof of Theorem Three dot Seventeen.",
+      "nonvacuity": "The all ones list lies in the normalized region via the identity matrix. Arbitrarily small changes of its first coordinate leave the region, so it lies on the ambient frontier.",
+      "quantifiers": "For each covered dimension, the conclusion applies to every list in the frontier of the normalized region in the complex coordinate space.",
+      "scope_and_credit": "The paper’s conjecture uses the boundary as the source of the inclusion. Theorem Three dot Seventeen states the reverse inclusion as a background result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Scaling by one is outside the requirement. A zero tail is unchanged by every permitted scaling, so the definition poses a substantive test at such a realizable boundary point.",
+      "clause": "radial-expansion",
+      "conclusion": "The target excludes the list with unchanged first coordinate and scaled tail from the normalized region. This is the projected nonmembership in Definition Three dot Sixteen.",
+      "definitions": "The projection deletes exactly the first coordinate. Prescribing that coordinate to be one identifies a projected member with the unique normalized list having that tail.",
+      "dependencies": "The projection is from Section Two and the radial condition is from Definition Three dot Sixteen. The Lean function implements reinsertion of the fixed first coordinate.",
+      "hypotheses": "The scalar is real and strictly larger than one. Multiplication of the other coordinates uses the complex embedding of that real scalar.",
+      "nonvacuity": "The quantifier includes the real scalar two, and the realization with zero tail is an example where the consequent condition can fail in the stated ambient space.",
+      "quantifiers": "Each boundary list is subject to the condition for every real scalar strictly larger than one. The tail scaling condition stays inside the universal boundary quantifier.",
+      "scope_and_credit": "Johnson and Paparella’s Conjecture Nine dot Two proposes that every boundary point is extremal. Observation Three dot Eighteen provides a separate sufficient condition for specific points.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "48011f6e486263b24973ca03e8dbc3b5513acfcaded4211ba9a8c6981e102945",
+  "repository": "lean4human/L4H-20261211-212002-2C5E-RadialExtremalityOfStochasticSpectrumBoundary",
+  "reviewer_operation": "site-review-zvt0iauPFI1Yrw44_jUDv8qHrRGP5iC2khNwae-ANvg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The two language fields and the Lean target retain the complete inclusion in Conjecture Nine dot Two. The original dimension bound, stochastic witness, spectral multiplicities, normalization, full ambient boundary and every real expanding scalar are accounted for in the paired clauses. Section Three defines both sets in the inclusion. Deleting the normalized first coordinate and reinserting one make its projected radial condition equivalent to the nonmembership in the target. Theorem Three dot Seventeen concerns the reverse inclusion. The independent Question Nine dot One concerns exact spectral representation of a Hadamard closed polyhedral cone or polytope.",
+  "source_digest": "daab38a8046a5f01a470eb3b95f1b93b3469230ec8962481416157cbfa7a10f1",
+  "target_id": "proposition"
+}
